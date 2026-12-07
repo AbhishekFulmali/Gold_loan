@@ -19,7 +19,7 @@ import dayjs from 'dayjs';
 import FormInput from '../../../components/forms/FormInput';
 import FormSelect from '../../../components/forms/FormSelect';
 import FormDatePicker from '../../../components/forms/FormDatePicker';
-import { useAppTheme } from '@/context/ThemeContext';
+import { useAppTheme } from '../../../context/ThemeContext';
 import {
   ABSENCE_REASON_OPTIONS,
   ATTENDANCE_STATUS,

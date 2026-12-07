@@ -25,8 +25,8 @@ import PersonOutlineIcon from '@mui/icons-material/PersonOutline';
 import CloseIcon from '@mui/icons-material/Close';
 import dayjs from 'dayjs';
 
-import { useAppTheme } from '@/context/ThemeContext';
-import { hexToRgba } from '@/assets/styles/theme';
+import { useAppTheme } from '../../../context/ThemeContext';
+import { hexToRgba } from '../../../assets/styles/theme';
 import { useNotification } from '../../../context/NotificationContext';
 import { handleApiError } from '../../../shared/api/axiosInstance';
 import AttendanceEntryForm from '../components/AttendanceEntryForm';

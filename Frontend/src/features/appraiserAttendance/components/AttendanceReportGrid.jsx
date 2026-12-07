@@ -3,7 +3,7 @@ import { Box, Chip, Paper, Typography } from '@mui/material';
 import { DataGrid } from '@mui/x-data-grid';
 import dayjs from 'dayjs';
 
-import { useAppTheme } from '@/context/ThemeContext';
+import { useAppTheme } from '../../../context/ThemeContext';
 import { PAGINATION } from '../../../shared/constants/appConstants';
 import { ATTENDANCE_STATUS } from '../constants/attendanceConstants';
 

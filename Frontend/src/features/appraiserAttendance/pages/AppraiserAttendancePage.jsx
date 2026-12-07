@@ -33,8 +33,8 @@ import dayjs from 'dayjs';
 import PageHeader from '../../../components/common/PageHeader';
 import { useAuth } from '../../../context/AuthContext';
 import { useNotification } from '../../../context/NotificationContext';
-import { useAppTheme } from '@/context/ThemeContext';
-import { hexToRgba } from '@/assets/styles/theme';
+import { useAppTheme } from '../../../context/ThemeContext';
+import { hexToRgba } from '../../../assets/styles/theme';
 import { handleApiError } from '../../../shared/api/axiosInstance';
 import AttendanceEntryForm from '../components/AttendanceEntryForm';
 import {

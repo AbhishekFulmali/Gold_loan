@@ -56,7 +56,7 @@ apiClient.interceptors.response.use(
       const auth = getAuth();
       if (!auth?.refreshToken) {
         localStorage.removeItem(STORAGE_KEYS.AUTH);
-        window.location.href = '/gold-loan/login';
+        window.location.href = '/GoldLoan/login';
         return Promise.reject(error);
       }
 
@@ -88,7 +88,7 @@ apiClient.interceptors.response.use(
       } catch (refreshError) {
         processQueue(refreshError, null);
         localStorage.removeItem(STORAGE_KEYS.AUTH);
-        window.location.href = '/gold-loan/login';
+        window.location.href = '/GoldLoan/login';
         return Promise.reject(refreshError);
       } finally {
         isRefreshing = false;

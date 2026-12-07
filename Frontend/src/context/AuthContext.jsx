@@ -76,7 +76,7 @@ export const AuthProvider = ({ children }) => {
    */
   const forceLogout = () => {
     logout();
-    window.location.href = '/gold-loan/login';
+    window.location.href = '/GoldLoan/login';
   };
 
   const isAuthenticated = !!auth?.accessToken;
