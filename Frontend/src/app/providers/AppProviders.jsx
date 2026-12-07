@@ -15,7 +15,7 @@ export default function AppProviders({ children }) {
       <ErrorBoundary>
         <AuthProvider>
           <NotificationProvider>
-            <BrowserRouter basename='/sarfaesi-management'>
+            <BrowserRouter basename='/gold-loan'>
               {children}
             </BrowserRouter>
           </NotificationProvider>

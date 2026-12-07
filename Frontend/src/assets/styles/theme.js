@@ -1,7 +1,7 @@
 import { createTheme } from '@mui/material/styles';
 
 /**
- * SARFAESI Management Portal — MUI Theme
+ * Gold Loan Management Portal — MUI Theme
  * Supports Light Mode (Enterprise CBI brand) and Neon Dark Mode.
  */
 

@@ -1,5 +1,5 @@
 -- ============================================================
--- LOCAL DEV SETUP — Dummy Users for SARFAESI Portal
+-- LOCAL DEV SETUP — Dummy Users for Gold Loan Portal
 -- Run this ONLY on your local Oracle DB
 -- NOT needed on server (server uses LDAP + MSSQL)
 -- ============================================================

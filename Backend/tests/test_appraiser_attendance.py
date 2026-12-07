@@ -92,7 +92,7 @@ class TestAppraiserAttendanceModule(unittest.TestCase):
 
     def test_routes_registered_in_fastapi_app(self):
         paths = {route.path for route in app.routes}
-        prefix = "/sarfaesi-management/api/v1/appraiser-attendance"
+        prefix = "/gold-loan/api/v1/appraiser-attendance"
         self.assertIn(f"{prefix}/appraisers", paths)
         self.assertIn(f"{prefix}/", paths)
         self.assertIn(f"{prefix}/financial-years", paths)

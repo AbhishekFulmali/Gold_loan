@@ -76,7 +76,7 @@ export const AuthProvider = ({ children }) => {
    */
   const forceLogout = () => {
     logout();
-    window.location.href = '/sarfaesi-management/login';
+    window.location.href = '/gold-loan/login';
   };
 
   const isAuthenticated = !!auth?.accessToken;

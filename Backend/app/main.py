@@ -44,8 +44,8 @@ STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
 settings = get_settings()
 
 app = FastAPI(
-    title="Sarfaesi MIS",
-    description="Sarfaesi MIS Module",
+    title="Gold Loan Portal",
+    description="Gold Loan Portal Module",
     version = "1.0.0",
     docs_url=None,
     redoc_url="/redoc",

@@ -11,20 +11,20 @@ export const API_CONFIG = {
 // API Endpoints
 export const ENDPOINTS = {
   AUTH: {
-    LOGIN: '/sarfaesi-management/api/v1/auth/login',
-    LOGOUT: '/sarfaesi-management/api/v1/auth/logout',
-    REFRESH: '/sarfaesi-management/api/v1/auth/refresh',
+    LOGIN: '/gold-loan/api/v1/auth/login',
+    LOGOUT: '/gold-loan/api/v1/auth/logout',
+    REFRESH: '/gold-loan/api/v1/auth/refresh',
   },
   USER: {
-    MY_ROLE: '/sarfaesi-management/api/v1/user/my-role',
+    MY_ROLE: '/gold-loan/api/v1/user/my-role',
   },
   APPRAISER_ATTENDANCE: {
-    APPRAISERS: '/sarfaesi-management/api/v1/appraiser-attendance/appraisers',
-    BASE: '/sarfaesi-management/api/v1/appraiser-attendance/',
-    FINANCIAL_YEARS: '/sarfaesi-management/api/v1/appraiser-attendance/financial-years',
-    REPORT: '/sarfaesi-management/api/v1/appraiser-attendance/report',
+    APPRAISERS: '/gold-loan/api/v1/appraiser-attendance/appraisers',
+    BASE: '/gold-loan/api/v1/appraiser-attendance/',
+    FINANCIAL_YEARS: '/gold-loan/api/v1/appraiser-attendance/financial-years',
+    REPORT: '/gold-loan/api/v1/appraiser-attendance/report',
     PROFILE: (appraiserId) =>
-      `/sarfaesi-management/api/v1/appraiser-attendance/appraiser/${encodeURIComponent(appraiserId)}/history`,
+      `/gold-loan/api/v1/appraiser-attendance/appraiser/${encodeURIComponent(appraiserId)}/history`,
   },
 };
 

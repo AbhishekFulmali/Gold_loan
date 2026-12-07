@@ -5,7 +5,7 @@ import { apiClient } from '../../../shared/api/axiosInstance';
  * @param {string} employeeId 
  */
 export const getEmployeeDetails = async (employeeId) => {
-  const response = await apiClient.get('/sarfaesi-management/api/v1/user/get-details', { params: { employee_id: employeeId } });
+  const response = await apiClient.get('/gold-loan/api/v1/user/get-details', { params: { employee_id: employeeId } });
   return response.data;
 };
 
@@ -16,7 +16,7 @@ export const getEmployeeDetails = async (employeeId) => {
  */
 export const getRoleMappings = async (role = null) => {
   const params = role ? { role } : {};
-  const response = await apiClient.get('/sarfaesi-management/api/v1/user/role-mappings', { params });
+  const response = await apiClient.get('/gold-loan/api/v1/user/role-mappings', { params });
   return response.data;
 };
 
@@ -26,7 +26,7 @@ export const getRoleMappings = async (role = null) => {
  * @returns {Promise<Object>} Created mapping
  */
 export const createRoleMapping = async (data) => {
-  const response = await apiClient.post('/sarfaesi-management/api/v1/user/role-mappings', data);
+  const response = await apiClient.post('/gold-loan/api/v1/user/role-mappings', data);
   return response.data;
 };
 
@@ -36,6 +36,6 @@ export const createRoleMapping = async (data) => {
  * @returns {Promise<boolean>} Success status
  */
 export const deleteRoleMapping = async (mappingId) => {
-  const response = await apiClient.delete(`/sarfaesi-management/api/v1/user/role-mappings/${mappingId}`);
+  const response = await apiClient.delete(`/gold-loan/api/v1/user/role-mappings/${mappingId}`);
   return response.data;
 };

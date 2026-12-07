@@ -74,14 +74,14 @@ export default function LoginPage() {
             <Box component="img" src={cbiImg} alt="CBI Logo" sx={{ width: '100%', height: '100%', objectFit: 'contain' }} />
           </Box>
           <Typography variant="h3" sx={{ fontWeight: 800, mb: 1, letterSpacing: '-0.02em', color: '#ffffff' }}>
-            SARFAESI Portal
+            Gold Loan Portal
           </Typography>
           <Typography variant="h6" sx={{ fontWeight: 400, color: '#ffffff', opacity: 1, mb: 3 }}>
-            Securitisation & Reconstruction of Financial Assets
+            Gold Loan Operations &amp; Appraiser Management
           </Typography>
           <Typography variant="body1" sx={{ color: '#ffffff', opacity: 0.95, maxWidth: 400, mx: 'auto', lineHeight: 1.8 }}>
-            Streamlined management of NPA accounts, Section 13(2) notices,
-            possession proceedings, and asset recovery tracking.
+            Streamlined management of gold loan operations, daily appraiser
+            attendance tracking, and branch MIS reporting.
           </Typography>
 
           {/* Feature pills 
@@ -125,7 +125,7 @@ export default function LoginPage() {
                 Welcome Back
               </Typography>
               <Typography variant="body2" sx={{ color: COLORS.textSecondary, mt: 0.5 }}>
-                Sign in to SARFAESI Management Portal
+                Sign in to Gold Loan Management Portal
               </Typography>
             </Box>
 
@@ -222,7 +222,7 @@ export default function LoginPage() {
             </Formik>
 
             <Typography variant="caption" sx={{ display: 'block', textAlign: 'center', mt: 3, color: COLORS.textMuted }}>
-              Central Bank of India — SARFAESI Module v1.0
+              Central Bank of India — Gold Loan Module v1.0
             </Typography>
           </CardContent>
         </Card>

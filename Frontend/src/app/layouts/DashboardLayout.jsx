@@ -262,7 +262,7 @@ export default function DashboardLayout() {
                 sx={{ height: 32, objectFit: 'contain' }} 
               />
               <Typography variant="h6" sx={{ fontSize: { xs: '0.9rem', sm: '1rem' }, fontWeight: 600, color: COLORS.textPrimary }}>
-                SARFAESI Management Portal
+                Gold Loan Management Portal
               </Typography>
             </Box>
 

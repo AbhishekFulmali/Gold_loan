@@ -11,7 +11,7 @@ from app.core.settings import get_settings
 
 settings = get_settings()
 
-oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/sarfaesi-management/api/v1/auth/login")
+oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/gold-loan/api/v1/auth/login")
 
 def validate_token(token: str = Depends(oauth2_scheme)):
     try:

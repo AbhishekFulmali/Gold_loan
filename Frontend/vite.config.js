@@ -15,5 +15,5 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: '/sarfaesi-management/'
+  base: '/gold-loan/'
 })
