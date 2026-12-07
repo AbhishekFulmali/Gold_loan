@@ -1,0 +1,51 @@
+For Maker (10001 / test123):
+
+Username: MTAwMDE=
+Password: dGVzdDEyMw==
+For Checker (10002 / test123):
+
+Username: MTAwMDI=
+Password: dGVzdDEyMw==
+For Admin (10003 / test123):
+
+Username: MTAwMDM=
+Password: dGVzdDEyMw==
+Just copy and paste those exact strings (MTAwMDE= and dGVzdDEyMw==) into the Swagger login modal, and it will log you in successfully!
+
+
+
+
+To run on Server::
+
+Switch Auth Mode (Line 37)
+python
+# Change from:
+USE_LOCAL_AUTH: bool = True
+# Change to:
+USE_LOCAL_AUTH: bool = False
+This switches from local Oracle dummy users → LDAP + MSSQL (real CBI authentication).
+
+2. Update Oracle DB Connection (Lines 43-47)
+Change these to your server Oracle DB credentials:
+
+python
+ORACLE_USER: str = "SARFASAI_MANAGER_V2"    # Same or different on server
+ORACLE_PASSWORD: str = "server_password"     # Server Oracle password
+ORACLE_SERVER: str = "10.x.x.x"             # Server Oracle IP (not 127.0.0.1)
+ORACLE_PORT: int = 1521
+ORACLE_SERVICE: str = "YOUR_SERVICE_NAME"    # Server service name (not FREEPDB1)
+3. Disable Swagger Docs (Optional — for security)
+In 
+
+main.py
+, change back to:
+
+python
+docs_url=None,
+redoc_url=None,
+That's it! Everything else auto-switches:
+Feature	Local (True)	Server (False)
+Login	Oracle local_users table	LDAP (Active Directory)
+User details	Oracle user_role_mapping	MSSQL MasterDB
+Zone/Region/Branch	Dummy data	MSSQL views
+SARFAESI data (accounts, notices, etc.)	Oracle	Oracle (same)
